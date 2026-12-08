@@ -15,8 +15,8 @@ st.caption("Analyze cleaned student records and academic performance.")
 # --------------------------------------------------
 # Put this app.py in the project root. The cleaned file should be
 # inside the data folder. Windows may hide the file extension.
-DATA_DIR = Path("data")
-CLEANED_FILE = DATA_DIR / "students_cleaned.csv"
+ROOT = Path(__file__).resolve().parent
+CLEANED_FILE = ROOT / "students_cleaned.csv"
 
 # --------------------------------------------------
 # LOAD DATA
