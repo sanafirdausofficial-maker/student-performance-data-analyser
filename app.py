@@ -27,7 +27,7 @@ st.set_page_config(
 )
 
 ROOT = Path(__file__).resolve().parent
-CLEANED_FILE = ROOT / "data" / "students_cleaned.csv"
+CLEANED_FILE = ROOT / "students_cleaned.csv"
 SUBJECTS = ["Maths", "Physics", "Chemistry", "English", "Computer"]
 GRADE_ORDER = ["A+", "A", "B", "C", "D", "E", "F"]
 
