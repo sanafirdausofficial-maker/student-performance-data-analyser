@@ -183,9 +183,6 @@ with st.sidebar:
     st.markdown("<h3 style='text-align:center;margin-top:0'>Navigation</h3>", unsafe_allow_html=True)
     page = st.radio("Go to", ["Overview", "Student Records", "Individual Performance"], label_visibility="collapsed")
     st.markdown("---")
-    if st.button("🔄 Refresh Data", use_container_width=True):
-        st.cache_data.clear()
-        st.rerun()
     st.markdown("---")
     st.caption(f"Loaded records: {len(df)}")
     st.caption(f"Subjects: {len(SUBJECTS)}")
