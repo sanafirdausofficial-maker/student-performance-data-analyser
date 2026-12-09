@@ -110,11 +110,29 @@ streamlit run app.py
 The main objective of this project is to develop practical Python and data analytics skills by transforming raw student records into meaningful academic insights.
 
 ## 👨‍💻 Project Status
+## 🚀 Live Project Dashboard
 
-**Development in Progress 🚧**
+The Student Performance Data Analyzer is deployed on Streamlit. 
+You can access the live application using the link below:
 
-More improvements and features will be added in future updates.
+### 🔗 [Open Student Performance Dashboard](https://student-performance-data-analysergit-h7lqvgelnaegzc84duebuh.streamlit.app/)
 
----
+The dashboard provides:
+- 📊 Overall student performance analysis
+- 👨‍🎓 Student records with search and grade filters
+- 📈 Individual student performance analysis
+- 🏆 Subject-wise comparison and grade distribution
+- 💡 Performance insights and quick takeaways
 
-⭐ If you find this project interesting, feel free to explore the repository!
+**Technology:** Python | Pandas | Streamlit | Data Visualization
+
+<img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/dc3c7ca4-4ec1-48f2-b45b-283d980d1f5d" />
+<img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/cdb66828-15d7-4c61-a4bf-1ae12f8692de" />
+<img width="1920" height="964" alt="image" src="https://github.com/user-attachments/assets/cd6a8078-35d9-48e4-8cdb-5e9679d717aa" />
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/a4703241-78a5-4e6a-9d49-2dd6ed574406" />
+<img width="1920" height="961" alt="image" src="https://github.com/user-attachments/assets/0908b2f6-7575-4906-9e0e-f47484cd862f" />
+
+
+
+
+
